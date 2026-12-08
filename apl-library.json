@@ -1,0 +1,20 @@
+{
+  "name": "oncecheck",
+  "package": "oncecheck",
+  "version": "1.0.0",
+  "title": "مكتبة oncecheck — مكتبة oncecheck للغة APL للغة APL",
+  "description": "مكتبة oncecheck للغة APL. كلمات عربية للغة APL تلف حزمة oncecheck.",
+  "entry": "oncecheck_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "oncecheck"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "oncecheck"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-oncecheck"
+}
