@@ -3,7 +3,7 @@
  "package": "oncecheck",
  "version": "1.0.0",
  "title": "مكتبة oncecheck للغة APL",
- "description": "مكتبة oncecheck للغة APL. كلمات عربية للغة APL تلف حزمة oncecheck.",
+ "description": "فحص مشاريع الجوال والويب للمخاطر التنظيمية بأسماء عربية: تسجيل الدخول والفحص والتقارير.",
  "entry": "oncecheck_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
